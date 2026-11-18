@@ -1,0 +1,49 @@
+name: NEERTRACE CI/CD Pipeline
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  test-and-build:
+    name: Build, Lint & Automated Tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20.x
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v3
+        with:
+          version: 11.5.0
+
+      - name: Install Dependencies
+        run: pnpm install --frozen-lockfile=false
+
+      - name: Build Shared Types & NRIE Engine
+        run: pnpm build:shared
+
+      - name: Run NRIE Engine & End-to-End Vitest Tests
+        run: pnpm test
+
+      - name: Build Backend Serverless API
+        run: pnpm build:backend
+
+      - name: Build Frontend Production SPA
+        run: pnpm build:frontend
+
+      - name: Setup AWS SAM
+        uses: aws-actions/setup-sam@v2
+
+      - name: Validate AWS SAM Template
+        run: |
+          cd infrastructure
+          sam validate --lint

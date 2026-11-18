@@ -1,0 +1,3018 @@
+{
+  "users": [
+    {
+      "id": "usr-admin-01",
+      "email": "admin@neertrace.gov.in",
+      "name": "Dr. Rajesh Rao (Super Administrator)",
+      "role": "SUPER_ADMIN",
+      "phoneNumber": "+91 98801 23456",
+      "emailVerified": true,
+      "reputationScore": 100,
+      "totalReportsSubmitted": 0,
+      "totalValidReports": 0,
+      "createdAt": "2026-11-14T14:45:55.943Z",
+      "passwordHash": "$2a$10$aC3Yu6DY0kgQkkDZ8HKqJ.hn2QkuTxKl/19A3bkSdgeG6oxCUv9DC",
+      "lastLoginAt": "2026-11-18T13:07:09.651Z"
+    },
+    {
+      "id": "usr-ops-01",
+      "email": "ops@neertrace.gov.in",
+      "name": "Kavitha Patil (Operations Manager)",
+      "role": "OPERATIONS_MANAGER",
+      "phoneNumber": "+91 98802 34567",
+      "emailVerified": true,
+      "reputationScore": 98,
+      "totalReportsSubmitted": 0,
+      "totalValidReports": 0,
+      "createdAt": "2026-11-14T14:45:55.943Z",
+      "passwordHash": "$2a$10$aC3Yu6DY0kgQkkDZ8HKqJ.qWGZPt9gVJfqJmYxeXZ2GjEA29DaWGq",
+      "lastLoginAt": "2026-11-16T17:34:53.037Z"
+    },
+    {
+      "id": "usr-field-01",
+      "email": "ramesh.field@neertrace.gov.in",
+      "name": "Ramesh Gowda (Zone 1 Field Tech)",
+      "role": "FIELD_WORKER",
+      "phoneNumber": "+91 98803 45678",
+      "wardAssigned": 2,
+      "emailVerified": true,
+      "reputationScore": 95,
+      "totalReportsSubmitted": 12,
+      "totalValidReports": 12,
+      "createdAt": "2026-11-14T14:45:55.943Z",
+      "passwordHash": "$2a$10$aC3Yu6DY0kgQkkDZ8HKqJ.3yxlIot8C2LVWMe8cq2gEnZT0gdFYS6",
+      "lastLoginAt": "2026-11-16T17:34:49.092Z"
+    },
+    {
+      "id": "usr-field-02",
+      "email": "suresh.field@neertrace.gov.in",
+      "name": "Suresh Kumar (Zone 2 Field Tech)",
+      "role": "FIELD_WORKER",
+      "phoneNumber": "+91 98804 56789",
+      "wardAssigned": 6,
+      "emailVerified": true,
+      "reputationScore": 92,
+      "totalReportsSubmitted": 8,
+      "totalValidReports": 8,
+      "createdAt": "2026-11-14T14:45:55.943Z",
+      "passwordHash": "$2a$10$aC3Yu6DY0kgQkkDZ8HKqJ.3yxlIot8C2LVWMe8cq2gEnZT0gdFYS6"
+    },
+    {
+      "id": "usr-cit-01",
+      "email": "ananya.citizen@gmail.com",
+      "name": "Ananya Sharma",
+      "role": "CITIZEN",
+      "phoneNumber": "+91 98450 11223",
+      "emailVerified": true,
+      "reputationScore": 85,
+      "totalReportsSubmitted": 4,
+      "totalValidReports": 4,
+      "createdAt": "2026-11-14T14:45:55.943Z",
+      "passwordHash": "$2a$10$aC3Yu6DY0kgQkkDZ8HKqJ.k9ONac8X2D.wT8G/iWFAU6CxFrIouMm",
+      "lastLoginAt": "2026-11-18T13:43:26.406Z",
+      "preferredLanguage": "en"
+    },
+    {
+      "id": "usr-cit-02",
+      "email": "praveen.citizen@gmail.com",
+      "name": "Praveen Hegde",
+      "role": "CITIZEN",
+      "phoneNumber": "+91 98451 22334",
+      "emailVerified": true,
+      "reputationScore": 80,
+      "totalReportsSubmitted": 3,
+      "totalValidReports": 3,
+      "createdAt": "2026-11-14T14:45:55.943Z",
+      "passwordHash": "$2a$10$aC3Yu6DY0kgQkkDZ8HKqJ.k9ONac8X2D.wT8G/iWFAU6CxFrIouMm"
+    }
+  ],
+  "waterPoints": [
+    {
+      "id": "wp-mys-001",
+      "uniqueCode": "MYS-W01-RO-001",
+      "name": "Mysore Palace North Gate RO Kiosk",
+      "category": "COMMUNITY_RO_KIOSK",
+      "location": {
+        "latitude": 12.3052,
+        "longitude": 76.6552,
+        "address": "North Gate, Palace Grounds, Chamundipuram",
+        "wardNumber": 1,
+        "wardName": "Chamundipuram"
+      },
+      "schedule": {
+        "morningHours": "06:00 - 11:30",
+        "eveningHours": "16:00 - 21:00",
+        "is24x7": false,
+        "notes": "Solar powered RO automated dispensing unit"
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "VERIFIED",
+      "reliabilityScore": 94,
+      "confidenceLevel": "HIGH",
+      "lastVerifiedTime": "2026-11-15T14:45:55.943Z",
+      "sensorInstalled": true,
+      "activeIncidentId": null,
+      "evidenceCount": 14,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-14T14:45:55.943Z",
+      "updatedAt": "2026-11-15T14:45:55.943Z"
+    },
+    {
+      "id": "wp-mys-002",
+      "uniqueCode": "MYS-W02-TAP-002",
+      "name": "Saraswathipuram 1st Main Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.3021,
+        "longitude": 76.6341,
+        "address": "1st Main, Near Fire Station, Saraswathipuram",
+        "wardNumber": 2,
+        "wardName": "Saraswathipuram"
+      },
+      "schedule": {
+        "morningHours": "06:00 - 09:30",
+        "eveningHours": "17:00 - 20:00",
+        "is24x7": false,
+        "notes": "Municipal supply lines, valve timed"
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "VERIFIED",
+      "reliabilityScore": 100,
+      "confidenceLevel": "HIGH",
+      "lastVerifiedTime": "2026-11-18T13:07:08.581Z",
+      "sensorInstalled": false,
+      "activeIncidentId": null,
+      "evidenceCount": 9,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-14T14:45:55.943Z",
+      "updatedAt": "2026-11-18T13:07:08.581Z"
+    },
+    {
+      "id": "wp-mys-003",
+      "uniqueCode": "MYS-W03-RO-003",
+      "name": "Gokulam 3rd Stage Community RO Kiosk",
+      "category": "COMMUNITY_RO_KIOSK",
+      "location": {
+        "latitude": 12.3275,
+        "longitude": 76.6298,
+        "address": "8th Cross, Temple Road, Gokulam 3rd Stage",
+        "wardNumber": 3,
+        "wardName": "Gokulam"
+      },
+      "schedule": {
+        "is24x7": true,
+        "notes": "Smart Card operated 20L can dispenser"
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "VERIFIED",
+      "reliabilityScore": 62,
+      "confidenceLevel": "HIGH",
+      "lastVerifiedTime": "2026-11-15T14:45:55.943Z",
+      "sensorInstalled": true,
+      "activeIncidentId": "inc-mys-25b955c7",
+      "evidenceCount": 19,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-14T14:45:55.943Z",
+      "updatedAt": "2026-11-16T14:56:19.785Z"
+    },
+    {
+      "id": "wp-mys-004",
+      "uniqueCode": "MYS-W06-TAP-004",
+      "name": "Devaraja Market Sayyaji Rao Road Public Tap",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.3115,
+        "longitude": 76.651,
+        "address": "West Entry, Sayyaji Rao Road, Devaraja Mohalla",
+        "wardNumber": 6,
+        "wardName": "Devaraja Mohalla"
+      },
+      "schedule": {
+        "morningHours": "05:30 - 10:30",
+        "eveningHours": "16:30 - 21:30",
+        "is24x7": false,
+        "notes": "High footfall public market standpost"
+      },
+      "status": "DEGRADED",
+      "verificationStatus": "CORROBORATED",
+      "reliabilityScore": 58,
+      "confidenceLevel": "MEDIUM",
+      "lastVerifiedTime": "2026-11-14T14:45:55.943Z",
+      "sensorInstalled": false,
+      "activeIncidentId": "inc-mys-001",
+      "evidenceCount": 6,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-14T14:45:55.943Z",
+      "updatedAt": "2026-11-16T12:45:55.943Z"
+    },
+    {
+      "id": "wp-mys-005",
+      "uniqueCode": "MYS-W05-ATM-005",
+      "name": "Kuvempunagar Bus Complex Water ATM",
+      "category": "WATER_ATM",
+      "location": {
+        "latitude": 12.288,
+        "longitude": 76.6265,
+        "address": "Opposite Bus Stand, Kuvempunagar",
+        "wardNumber": 5,
+        "wardName": "Kuvempunagar"
+      },
+      "schedule": {
+        "is24x7": true,
+        "notes": "Coin and UPI enabled pure cold drinking water"
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "VERIFIED",
+      "reliabilityScore": 62,
+      "confidenceLevel": "HIGH",
+      "lastVerifiedTime": "2026-11-15T14:45:55.943Z",
+      "sensorInstalled": true,
+      "activeIncidentId": "inc-mys-eb49808a",
+      "evidenceCount": 13,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-14T14:45:55.943Z",
+      "updatedAt": "2026-11-16T14:58:35.079Z"
+    },
+    {
+      "id": "wp-mys-006",
+      "uniqueCode": "MYS-W04-BW-006",
+      "name": "Jayalakshmipuram Community Borewell Point",
+      "category": "PUBLIC_BOREWELL",
+      "location": {
+        "latitude": 12.319,
+        "longitude": 76.632,
+        "address": "5th Main, Jayalakshmipuram Park Road",
+        "wardNumber": 4,
+        "wardName": "Jayalakshmipuram"
+      },
+      "schedule": {
+        "morningHours": "06:00 - 10:00",
+        "eveningHours": "17:00 - 20:00",
+        "is24x7": false
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "VERIFIED",
+      "reliabilityScore": 82,
+      "confidenceLevel": "MEDIUM",
+      "lastVerifiedTime": "2026-11-14T14:45:55.943Z",
+      "sensorInstalled": false,
+      "activeIncidentId": null,
+      "evidenceCount": 5,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-14T14:45:55.943Z",
+      "updatedAt": "2026-11-14T14:45:55.943Z"
+    },
+    {
+      "id": "wp-mys-007",
+      "uniqueCode": "MYS-W09-RO-007",
+      "name": "Nazarbad Police Station Junction Kiosk",
+      "category": "COMMUNITY_RO_KIOSK",
+      "location": {
+        "latitude": 12.3098,
+        "longitude": 76.6685,
+        "address": "Junction near SP Office, Nazarbad",
+        "wardNumber": 9,
+        "wardName": "Nazarbad"
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "VERIFIED",
+      "reliabilityScore": 90,
+      "confidenceLevel": "HIGH",
+      "lastVerifiedTime": "2026-11-15T14:45:55.943Z",
+      "sensorInstalled": true,
+      "activeIncidentId": null,
+      "evidenceCount": 11,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-14T14:45:55.943Z",
+      "updatedAt": "2026-11-15T14:45:55.943Z"
+    },
+    {
+      "id": "wp-mys-008",
+      "uniqueCode": "MYS-W10-TAP-008",
+      "name": "Bannimantap Torch Light Ground Public Tap",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.336,
+        "longitude": 76.653,
+        "address": "Ring Road Entrance, Bannimantap",
+        "wardNumber": 10,
+        "wardName": "Bannimantap"
+      },
+      "schedule": {
+        "morningHours": "06:00 - 09:00",
+        "eveningHours": "17:00 - 19:30",
+        "is24x7": false
+      },
+      "status": "MAINTENANCE",
+      "verificationStatus": "VERIFIED",
+      "reliabilityScore": 35,
+      "confidenceLevel": "HIGH",
+      "lastVerifiedTime": "2026-11-15T14:45:55.943Z",
+      "sensorInstalled": false,
+      "activeIncidentId": "inc-mys-002",
+      "evidenceCount": 8,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-14T14:45:55.943Z",
+      "updatedAt": "2026-11-15T14:45:55.943Z"
+    },
+    {
+      "id": "wp-mys-009",
+      "uniqueCode": "MYS-W11-RO-009",
+      "name": "Hebbal Industrial Area Worker RO Hub",
+      "category": "COMMUNITY_RO_KIOSK",
+      "location": {
+        "latitude": 12.355,
+        "longitude": 76.612,
+        "address": "Main Gate, Hebbal Electronic City Layout",
+        "wardNumber": 11,
+        "wardName": "Hebbal Industrial Area"
+      },
+      "schedule": {
+        "is24x7": true,
+        "notes": "Industrial corridor high capacity RO"
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "VERIFIED",
+      "reliabilityScore": 95,
+      "confidenceLevel": "HIGH",
+      "lastVerifiedTime": "2026-11-15T14:45:55.943Z",
+      "sensorInstalled": true,
+      "activeIncidentId": null,
+      "evidenceCount": 22,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-14T14:45:55.943Z",
+      "updatedAt": "2026-11-15T14:45:55.943Z"
+    },
+    {
+      "id": "wp-mys-010",
+      "uniqueCode": "MYS-W12-TK-010",
+      "name": "Vijayanagar 2nd Stage Water Tank Outlet",
+      "category": "OVERHEAD_TANK_OUTLET",
+      "location": {
+        "latitude": 12.332,
+        "longitude": 76.605,
+        "address": "High Overhead Tank Road, Vijayanagar 2nd Stage",
+        "wardNumber": 12,
+        "wardName": "Vijayanagar 2nd Stage"
+      },
+      "schedule": {
+        "morningHours": "06:00 - 10:00",
+        "eveningHours": "16:00 - 20:00",
+        "is24x7": false
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "VERIFIED",
+      "reliabilityScore": 89,
+      "confidenceLevel": "HIGH",
+      "lastVerifiedTime": "2026-11-15T14:45:55.943Z",
+      "sensorInstalled": true,
+      "activeIncidentId": null,
+      "evidenceCount": 15,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-14T14:45:55.943Z",
+      "updatedAt": "2026-11-15T14:45:55.943Z"
+    },
+    {
+      "id": "wp-mys-f86cff",
+      "uniqueCode": "MYS-W02-WP-MYS",
+      "name": "Kukkarahalli Lake North Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.312,
+        "longitude": 76.631,
+        "address": "Kukkarahalli Lake North Trail, Ward 2",
+        "wardNumber": 2,
+        "wardName": "Ward 2"
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "PENDING",
+      "reliabilityScore": 70,
+      "confidenceLevel": "MEDIUM",
+      "lastVerifiedTime": null,
+      "sensorInstalled": false,
+      "activeIncidentId": null,
+      "evidenceCount": 0,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-16T14:56:19.771Z",
+      "updatedAt": "2026-11-16T14:56:19.771Z"
+    },
+    {
+      "id": "wp-mys-932d44",
+      "uniqueCode": "MYS-W02-WP-MYS",
+      "name": "Kukkarahalli Lake North Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.312,
+        "longitude": 76.631,
+        "address": "Kukkarahalli Lake North Trail, Ward 2",
+        "wardNumber": 2,
+        "wardName": "Ward 2"
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "PENDING",
+      "reliabilityScore": 70,
+      "confidenceLevel": "MEDIUM",
+      "lastVerifiedTime": null,
+      "sensorInstalled": false,
+      "activeIncidentId": null,
+      "evidenceCount": 0,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-16T14:57:30.469Z",
+      "updatedAt": "2026-11-16T14:57:30.469Z"
+    },
+    {
+      "id": "wp-mys-584495",
+      "uniqueCode": "MYS-W02-WP-MYS",
+      "name": "Kukkarahalli Lake North Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.312,
+        "longitude": 76.631,
+        "address": "Kukkarahalli Lake North Trail, Ward 2",
+        "wardNumber": 2,
+        "wardName": "Ward 2"
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "PENDING",
+      "reliabilityScore": 70,
+      "confidenceLevel": "MEDIUM",
+      "lastVerifiedTime": null,
+      "sensorInstalled": false,
+      "activeIncidentId": null,
+      "evidenceCount": 0,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-16T14:58:35.056Z",
+      "updatedAt": "2026-11-16T14:58:35.056Z"
+    },
+    {
+      "id": "wp-mys-e02003",
+      "uniqueCode": "MYS-W02-WP-MYS",
+      "name": "Kukkarahalli Lake North Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.312,
+        "longitude": 76.631,
+        "address": "Kukkarahalli Lake North Trail, Ward 2",
+        "wardNumber": 2,
+        "wardName": "Ward 2"
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "PENDING",
+      "reliabilityScore": 70,
+      "confidenceLevel": "MEDIUM",
+      "lastVerifiedTime": null,
+      "sensorInstalled": false,
+      "activeIncidentId": null,
+      "evidenceCount": 0,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-16T17:18:51.137Z",
+      "updatedAt": "2026-11-16T17:18:51.137Z"
+    },
+    {
+      "id": "wp-test-int-1794849623086",
+      "uniqueCode": "MYS-TEST-3086",
+      "name": "Integration Test Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.308,
+        "longitude": 76.652,
+        "wardNumber": 6
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "VERIFIED",
+      "reliabilityScore": 80,
+      "confidenceLevel": "HIGH",
+      "lastVerifiedTime": "2026-11-16T17:20:23.086Z",
+      "sensorInstalled": false,
+      "activeIncidentId": "inc-mys-8f9b4d83",
+      "evidenceCount": 1,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-16T17:20:23.086Z",
+      "updatedAt": "2026-11-16T17:20:23.176Z"
+    },
+    {
+      "id": "wp-mys-538c92",
+      "uniqueCode": "MYS-W02-WP-MYS",
+      "name": "Kukkarahalli Lake North Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.312,
+        "longitude": 76.631,
+        "address": "Kukkarahalli Lake North Trail, Ward 2",
+        "wardNumber": 2,
+        "wardName": "Ward 2"
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "PENDING",
+      "reliabilityScore": 70,
+      "confidenceLevel": "MEDIUM",
+      "lastVerifiedTime": null,
+      "sensorInstalled": false,
+      "activeIncidentId": null,
+      "evidenceCount": 0,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-16T17:20:23.142Z",
+      "updatedAt": "2026-11-16T17:20:23.142Z"
+    },
+    {
+      "id": "wp-test-int-1794921483842",
+      "uniqueCode": "MYS-TEST-3842",
+      "name": "Integration Test Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.308,
+        "longitude": 76.652,
+        "wardNumber": 6
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "VERIFIED",
+      "reliabilityScore": 80,
+      "confidenceLevel": "HIGH",
+      "lastVerifiedTime": "2026-11-17T13:18:03.842Z",
+      "sensorInstalled": false,
+      "activeIncidentId": "inc-mys-a5266281",
+      "evidenceCount": 1,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-17T13:18:03.842Z",
+      "updatedAt": "2026-11-17T13:18:03.976Z"
+    },
+    {
+      "id": "wp-mys-5faa67",
+      "uniqueCode": "MYS-W02-WP-MYS",
+      "name": "Kukkarahalli Lake North Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.312,
+        "longitude": 76.631,
+        "address": "Kukkarahalli Lake North Trail, Ward 2",
+        "wardNumber": 2,
+        "wardName": "Ward 2"
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "PENDING",
+      "reliabilityScore": 70,
+      "confidenceLevel": "MEDIUM",
+      "lastVerifiedTime": null,
+      "sensorInstalled": false,
+      "activeIncidentId": null,
+      "evidenceCount": 0,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-17T13:18:03.912Z",
+      "updatedAt": "2026-11-17T13:18:03.912Z"
+    },
+    {
+      "id": "wp-test-int-1794923583328",
+      "uniqueCode": "MYS-TEST-3328",
+      "name": "Integration Test Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.308,
+        "longitude": 76.652,
+        "wardNumber": 6
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "VERIFIED",
+      "reliabilityScore": 80,
+      "confidenceLevel": "HIGH",
+      "lastVerifiedTime": "2026-11-17T13:53:03.328Z",
+      "sensorInstalled": false,
+      "activeIncidentId": "inc-mys-65e001d8",
+      "evidenceCount": 1,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-17T13:53:03.328Z",
+      "updatedAt": "2026-11-17T13:53:03.395Z"
+    },
+    {
+      "id": "wp-mys-e7941e",
+      "uniqueCode": "MYS-W02-WP-MYS",
+      "name": "Kukkarahalli Lake North Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.312,
+        "longitude": 76.631,
+        "address": "Kukkarahalli Lake North Trail, Ward 2",
+        "wardNumber": 2,
+        "wardName": "Ward 2"
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "PENDING",
+      "reliabilityScore": 70,
+      "confidenceLevel": "MEDIUM",
+      "lastVerifiedTime": null,
+      "sensorInstalled": false,
+      "activeIncidentId": null,
+      "evidenceCount": 0,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-17T13:53:03.380Z",
+      "updatedAt": "2026-11-17T13:53:03.380Z"
+    },
+    {
+      "id": "wp-test-int-1794923660247",
+      "uniqueCode": "MYS-TEST-0247",
+      "name": "Integration Test Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.308,
+        "longitude": 76.652,
+        "wardNumber": 6
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "VERIFIED",
+      "reliabilityScore": 80,
+      "confidenceLevel": "HIGH",
+      "lastVerifiedTime": "2026-11-17T13:54:20.247Z",
+      "sensorInstalled": false,
+      "activeIncidentId": "inc-mys-11a2d4ac",
+      "evidenceCount": 1,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-17T13:54:20.247Z",
+      "updatedAt": "2026-11-17T13:54:20.312Z"
+    },
+    {
+      "id": "wp-mys-15d971",
+      "uniqueCode": "MYS-W02-WP-MYS",
+      "name": "Kukkarahalli Lake North Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.312,
+        "longitude": 76.631,
+        "address": "Kukkarahalli Lake North Trail, Ward 2",
+        "wardNumber": 2,
+        "wardName": "Ward 2"
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "PENDING",
+      "reliabilityScore": 70,
+      "confidenceLevel": "MEDIUM",
+      "lastVerifiedTime": null,
+      "sensorInstalled": false,
+      "activeIncidentId": null,
+      "evidenceCount": 0,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-17T13:54:20.283Z",
+      "updatedAt": "2026-11-17T13:54:20.283Z"
+    },
+    {
+      "id": "wp-test-int-1794923783081",
+      "uniqueCode": "MYS-TEST-3081",
+      "name": "Integration Test Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.308,
+        "longitude": 76.652,
+        "wardNumber": 6
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "VERIFIED",
+      "reliabilityScore": 80,
+      "confidenceLevel": "HIGH",
+      "lastVerifiedTime": "2026-11-17T13:56:23.081Z",
+      "sensorInstalled": false,
+      "activeIncidentId": "inc-mys-3cab5adf",
+      "evidenceCount": 1,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-17T13:56:23.081Z",
+      "updatedAt": "2026-11-17T13:56:23.152Z"
+    },
+    {
+      "id": "wp-mys-12f9f1",
+      "uniqueCode": "MYS-W02-WP-MYS",
+      "name": "Kukkarahalli Lake North Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.312,
+        "longitude": 76.631,
+        "address": "Kukkarahalli Lake North Trail, Ward 2",
+        "wardNumber": 2,
+        "wardName": "Ward 2"
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "PENDING",
+      "reliabilityScore": 70,
+      "confidenceLevel": "MEDIUM",
+      "lastVerifiedTime": null,
+      "sensorInstalled": false,
+      "activeIncidentId": null,
+      "evidenceCount": 0,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-17T13:56:23.123Z",
+      "updatedAt": "2026-11-17T13:56:23.123Z"
+    },
+    {
+      "id": "wp-test-int-1794923966684",
+      "uniqueCode": "MYS-TEST-6684",
+      "name": "Integration Test Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.308,
+        "longitude": 76.652,
+        "wardNumber": 6
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "VERIFIED",
+      "reliabilityScore": 80,
+      "confidenceLevel": "HIGH",
+      "lastVerifiedTime": "2026-11-17T13:59:26.684Z",
+      "sensorInstalled": false,
+      "activeIncidentId": "inc-mys-3d290728",
+      "evidenceCount": 1,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-17T13:59:26.684Z",
+      "updatedAt": "2026-11-17T13:59:26.764Z"
+    },
+    {
+      "id": "wp-mys-3cac62",
+      "uniqueCode": "MYS-W02-WP-MYS",
+      "name": "Kukkarahalli Lake North Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.312,
+        "longitude": 76.631,
+        "address": "Kukkarahalli Lake North Trail, Ward 2",
+        "wardNumber": 2,
+        "wardName": "Ward 2"
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "PENDING",
+      "reliabilityScore": 70,
+      "confidenceLevel": "MEDIUM",
+      "lastVerifiedTime": null,
+      "sensorInstalled": false,
+      "activeIncidentId": null,
+      "evidenceCount": 0,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-17T13:59:26.740Z",
+      "updatedAt": "2026-11-17T13:59:26.740Z"
+    },
+    {
+      "id": "wp-test-int-1794924086258",
+      "uniqueCode": "MYS-TEST-6258",
+      "name": "Integration Test Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.308,
+        "longitude": 76.652,
+        "wardNumber": 6
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "VERIFIED",
+      "reliabilityScore": 80,
+      "confidenceLevel": "HIGH",
+      "lastVerifiedTime": "2026-11-17T14:01:26.258Z",
+      "sensorInstalled": false,
+      "activeIncidentId": "inc-mys-436000ec",
+      "evidenceCount": 1,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-17T14:01:26.258Z",
+      "updatedAt": "2026-11-17T14:01:26.335Z"
+    },
+    {
+      "id": "wp-mys-7b81e2",
+      "uniqueCode": "MYS-W02-WP-MYS",
+      "name": "Kukkarahalli Lake North Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.312,
+        "longitude": 76.631,
+        "address": "Kukkarahalli Lake North Trail, Ward 2",
+        "wardNumber": 2,
+        "wardName": "Ward 2"
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "PENDING",
+      "reliabilityScore": 70,
+      "confidenceLevel": "MEDIUM",
+      "lastVerifiedTime": null,
+      "sensorInstalled": false,
+      "activeIncidentId": null,
+      "evidenceCount": 0,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-17T14:01:26.315Z",
+      "updatedAt": "2026-11-17T14:01:26.315Z"
+    },
+    {
+      "id": "wp-test-int-1794926831915",
+      "uniqueCode": "MYS-TEST-1915",
+      "name": "Integration Test Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.308,
+        "longitude": 76.652,
+        "wardNumber": 6
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "VERIFIED",
+      "reliabilityScore": 80,
+      "confidenceLevel": "HIGH",
+      "lastVerifiedTime": "2026-11-17T14:47:11.915Z",
+      "sensorInstalled": false,
+      "activeIncidentId": "inc-mys-45d0bd06",
+      "evidenceCount": 1,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-17T14:47:11.915Z",
+      "updatedAt": "2026-11-17T14:47:12.018Z"
+    },
+    {
+      "id": "wp-mys-af2149",
+      "uniqueCode": "MYS-W02-WP-MYS",
+      "name": "Kukkarahalli Lake North Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.312,
+        "longitude": 76.631,
+        "address": "Kukkarahalli Lake North Trail, Ward 2",
+        "wardNumber": 2,
+        "wardName": "Ward 2"
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "PENDING",
+      "reliabilityScore": 70,
+      "confidenceLevel": "MEDIUM",
+      "lastVerifiedTime": null,
+      "sensorInstalled": false,
+      "activeIncidentId": null,
+      "evidenceCount": 0,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-17T14:47:11.981Z",
+      "updatedAt": "2026-11-17T14:47:11.981Z"
+    },
+    {
+      "id": "wp-test-int-1794936414856",
+      "uniqueCode": "MYS-TEST-4856",
+      "name": "Integration Test Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.308,
+        "longitude": 76.652,
+        "wardNumber": 6
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "VERIFIED",
+      "reliabilityScore": 80,
+      "confidenceLevel": "HIGH",
+      "lastVerifiedTime": "2026-11-17T17:26:54.856Z",
+      "sensorInstalled": false,
+      "activeIncidentId": "inc-mys-d2a5cbfa",
+      "evidenceCount": 1,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-17T17:26:54.856Z",
+      "updatedAt": "2026-11-17T17:26:54.880Z"
+    },
+    {
+      "id": "wp-mys-89d71c",
+      "uniqueCode": "MYS-W02-WP-MYS",
+      "name": "Kukkarahalli Lake North Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.312,
+        "longitude": 76.631,
+        "address": "Kukkarahalli Lake North Trail, Ward 2",
+        "wardNumber": 2,
+        "wardName": "Ward 2"
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "PENDING",
+      "reliabilityScore": 70,
+      "confidenceLevel": "MEDIUM",
+      "lastVerifiedTime": null,
+      "sensorInstalled": false,
+      "activeIncidentId": null,
+      "evidenceCount": 0,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-17T17:26:54.866Z",
+      "updatedAt": "2026-11-17T17:26:54.866Z"
+    },
+    {
+      "id": "wp-test-int-1795007229654",
+      "uniqueCode": "MYS-TEST-9654",
+      "name": "Integration Test Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.308,
+        "longitude": 76.652,
+        "wardNumber": 6
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "VERIFIED",
+      "reliabilityScore": 80,
+      "confidenceLevel": "HIGH",
+      "lastVerifiedTime": "2026-11-18T13:07:09.654Z",
+      "sensorInstalled": false,
+      "activeIncidentId": "inc-mys-7a07ba95",
+      "evidenceCount": 1,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-18T13:07:09.654Z",
+      "updatedAt": "2026-11-18T13:07:09.708Z"
+    },
+    {
+      "id": "wp-mys-a7e22e",
+      "uniqueCode": "MYS-W02-WP-MYS",
+      "name": "Kukkarahalli Lake North Standpost",
+      "category": "STANDPOST_TAP",
+      "location": {
+        "latitude": 12.312,
+        "longitude": 76.631,
+        "address": "Kukkarahalli Lake North Trail, Ward 2",
+        "wardNumber": 2,
+        "wardName": "Ward 2"
+      },
+      "schedule": {
+        "is24x7": true
+      },
+      "status": "OPERATIONAL",
+      "verificationStatus": "PENDING",
+      "reliabilityScore": 70,
+      "confidenceLevel": "MEDIUM",
+      "lastVerifiedTime": null,
+      "sensorInstalled": false,
+      "activeIncidentId": null,
+      "evidenceCount": 0,
+      "createdBy": "usr-admin-01",
+      "createdAt": "2026-11-18T13:07:09.691Z",
+      "updatedAt": "2026-11-18T13:07:09.691Z"
+    }
+  ],
+  "incidents": [
+    {
+      "id": "inc-mys-001",
+      "waterPointId": "wp-mys-004",
+      "waterPointName": "Devaraja Market Sayyaji Rao Road Public Tap",
+      "waterPointLocation": {
+        "latitude": 12.3115,
+        "longitude": 76.651,
+        "address": "West Entry, Sayyaji Rao Road, Devaraja Mohalla",
+        "wardNumber": 6,
+        "wardName": "Devaraja Mohalla"
+      },
+      "status": "CORROBORATED",
+      "severity": "MEDIUM",
+      "category": "LOW_FLOW",
+      "title": "Severely Reduced Flow at Devaraja Market West Tap",
+      "summary": "Multiple vendors and visitors report trickle flow during afternoon peak operating hours.",
+      "reportCount": 2,
+      "reportIds": [
+        "rep-mys-001",
+        "rep-mys-002"
+      ],
+      "contributingReporters": [
+        "usr-cit-01",
+        "usr-cit-02"
+      ],
+      "initialReportedAt": "2026-11-16T12:45:55.943Z",
+      "corroboratedAt": "2026-11-16T13:45:55.943Z",
+      "updatedAt": "2026-11-16T13:45:55.943Z",
+      "aiExplanation": "NRIE Multi-Signal Corroborator confirmed 2 independent citizen submissions within 28 meters and 45 minutes of each other. Corroboration threshold achieved; status escalated to CORROBORATED."
+    },
+    {
+      "id": "inc-mys-002",
+      "waterPointId": "wp-mys-008",
+      "waterPointName": "Bannimantap Torch Light Ground Public Tap",
+      "waterPointLocation": {
+        "latitude": 12.336,
+        "longitude": 76.653,
+        "address": "Ring Road Entrance, Bannimantap",
+        "wardNumber": 10,
+        "wardName": "Bannimantap"
+      },
+      "status": "REPAIR_IN_PROGRESS",
+      "severity": "HIGH",
+      "category": "DAMAGED_TAP",
+      "title": "Main Brass Valve Sheared at Bannimantap Standpost",
+      "summary": "Tap handle snapped causing continuous drainage wastage; valve assembly replacement scheduled.",
+      "reportCount": 3,
+      "reportIds": [
+        "rep-mys-003"
+      ],
+      "contributingReporters": [
+        "usr-cit-01"
+      ],
+      "initialReportedAt": "2026-11-15T14:45:55.943Z",
+      "corroboratedAt": "2026-11-15T14:45:55.943Z",
+      "verifiedAt": "2026-11-15T14:45:55.943Z",
+      "assignedAt": "2026-11-15T14:45:55.943Z",
+      "repairStartedAt": "2026-11-16T12:45:55.943Z",
+      "assignedWorkerId": "usr-field-02",
+      "assignedWorkerName": "Suresh Kumar (Zone 2 Field Tech)",
+      "verifiedBy": "usr-ops-01",
+      "verifiedByRole": "OPERATIONS_MANAGER",
+      "updatedAt": "2026-11-16T12:45:55.943Z",
+      "aiExplanation": "Field technician Suresh Kumar dispatched with replacement 3/4 inch brass lever valve kit. Repair actively underway."
+    },
+    {
+      "id": "inc-demo-001",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "waterPointLocation": {
+        "latitude": 12.3021,
+        "longitude": 76.6341,
+        "address": "1st Main, Near Fire Station, Saraswathipuram",
+        "wardNumber": 2,
+        "wardName": "Saraswathipuram"
+      },
+      "status": "RESOLVED",
+      "severity": "HIGH",
+      "category": "NO_WATER",
+      "title": "No water reported at Saraswathipuram Standpost",
+      "summary": "Zero water flow from municipal tap this morning.",
+      "reportCount": 2,
+      "reportIds": [
+        "rep-demo-001",
+        "rep-demo-002"
+      ],
+      "contributingReporters": [
+        "usr-cit-01",
+        "usr-cit-02"
+      ],
+      "initialReportedAt": "2026-11-18T13:07:08.580Z",
+      "updatedAt": "2026-11-18T13:07:08.581Z",
+      "corroboratedAt": "2026-11-18T13:07:08.580Z",
+      "verifiedAt": "2026-11-18T13:07:08.580Z",
+      "verifiedBy": "usr-admin-01",
+      "verifiedByRole": "SUPER_ADMIN",
+      "assignedWorkerId": "usr-field-01",
+      "resolvedAt": "2026-11-18T13:07:08.581Z"
+    },
+    {
+      "id": "inc-mys-25b955c7",
+      "waterPointId": "wp-mys-003",
+      "waterPointName": "Gokulam 3rd Stage Community RO Kiosk",
+      "waterPointLocation": {
+        "latitude": 12.3275,
+        "longitude": 76.6298,
+        "address": "8th Cross, Temple Road, Gokulam 3rd Stage",
+        "wardNumber": 3,
+        "wardName": "Gokulam"
+      },
+      "status": "SUSPECTED",
+      "severity": "LOW",
+      "category": "LOW_FLOW",
+      "title": "LOW FLOW reported at Gokulam 3rd Stage Community RO Kiosk",
+      "summary": "Low water flow observed during morning hours",
+      "reportCount": 1,
+      "reportIds": [
+        "rep-mys-4e61101c"
+      ],
+      "contributingReporters": [
+        "usr-cit-01"
+      ],
+      "initialReportedAt": "2026-11-16T14:56:19.782Z",
+      "updatedAt": "2026-11-16T14:56:19.782Z",
+      "aiExplanation": "Initial unverified citizen report received from Ananya Sharma. Geotagged within 16m."
+    },
+    {
+      "id": "inc-mys-eb49808a",
+      "waterPointId": "wp-mys-005",
+      "waterPointName": "Kuvempunagar Bus Complex Water ATM",
+      "waterPointLocation": {
+        "latitude": 12.288,
+        "longitude": 76.6265,
+        "address": "Opposite Bus Stand, Kuvempunagar",
+        "wardNumber": 5,
+        "wardName": "Kuvempunagar"
+      },
+      "status": "SUSPECTED",
+      "severity": "LOW",
+      "category": "LOW_FLOW",
+      "title": "LOW FLOW reported at Kuvempunagar Bus Complex Water ATM",
+      "summary": "Low water flow observed during morning hours",
+      "reportCount": 1,
+      "reportIds": [
+        "rep-mys-f8df74fe"
+      ],
+      "contributingReporters": [
+        "usr-cit-01"
+      ],
+      "initialReportedAt": "2026-11-16T14:58:35.073Z",
+      "updatedAt": "2026-11-16T14:58:35.073Z",
+      "aiExplanation": "Initial unverified citizen report received from Ananya Sharma. Geotagged within 16m."
+    },
+    {
+      "id": "inc-mys-8f9b4d83",
+      "waterPointId": "wp-test-int-1794849623086",
+      "waterPointName": "Integration Test Standpost",
+      "waterPointLocation": {
+        "latitude": 12.308,
+        "longitude": 76.652,
+        "wardNumber": 6
+      },
+      "status": "SUSPECTED",
+      "severity": "LOW",
+      "category": "LOW_FLOW",
+      "title": "LOW FLOW reported at Integration Test Standpost",
+      "summary": "Low water flow observed during morning hours",
+      "reportCount": 1,
+      "reportIds": [
+        "rep-mys-3eed68d1"
+      ],
+      "contributingReporters": [
+        "usr-cit-01"
+      ],
+      "initialReportedAt": "2026-11-16T17:20:23.169Z",
+      "updatedAt": "2026-11-16T17:20:23.169Z",
+      "aiExplanation": "Initial unverified citizen report received from Ananya Sharma. Geotagged within 16m."
+    },
+    {
+      "id": "inc-mys-a5266281",
+      "waterPointId": "wp-test-int-1794921483842",
+      "waterPointName": "Integration Test Standpost",
+      "waterPointLocation": {
+        "latitude": 12.308,
+        "longitude": 76.652,
+        "wardNumber": 6
+      },
+      "status": "SUSPECTED",
+      "severity": "LOW",
+      "category": "LOW_FLOW",
+      "title": "LOW FLOW reported at Integration Test Standpost",
+      "summary": "Low water flow observed during morning hours",
+      "reportCount": 1,
+      "reportIds": [
+        "rep-mys-2878502c"
+      ],
+      "contributingReporters": [
+        "usr-cit-01"
+      ],
+      "initialReportedAt": "2026-11-17T13:18:03.965Z",
+      "updatedAt": "2026-11-17T13:18:03.965Z",
+      "aiExplanation": "Initial unverified citizen report received from Ananya Sharma. Geotagged within 16m."
+    },
+    {
+      "id": "inc-mys-65e001d8",
+      "waterPointId": "wp-test-int-1794923583328",
+      "waterPointName": "Integration Test Standpost",
+      "waterPointLocation": {
+        "latitude": 12.308,
+        "longitude": 76.652,
+        "wardNumber": 6
+      },
+      "status": "SUSPECTED",
+      "severity": "LOW",
+      "category": "LOW_FLOW",
+      "title": "LOW FLOW reported at Integration Test Standpost",
+      "summary": "Low water flow observed during morning hours",
+      "reportCount": 1,
+      "reportIds": [
+        "rep-mys-4d213558"
+      ],
+      "contributingReporters": [
+        "usr-cit-01"
+      ],
+      "initialReportedAt": "2026-11-17T13:53:03.392Z",
+      "updatedAt": "2026-11-17T13:53:03.392Z",
+      "aiExplanation": "Initial unverified citizen report received from Ananya Sharma. Geotagged within 16m."
+    },
+    {
+      "id": "inc-mys-11a2d4ac",
+      "waterPointId": "wp-test-int-1794923660247",
+      "waterPointName": "Integration Test Standpost",
+      "waterPointLocation": {
+        "latitude": 12.308,
+        "longitude": 76.652,
+        "wardNumber": 6
+      },
+      "status": "SUSPECTED",
+      "severity": "LOW",
+      "category": "LOW_FLOW",
+      "title": "LOW FLOW reported at Integration Test Standpost",
+      "summary": "Low water flow observed during morning hours",
+      "reportCount": 1,
+      "reportIds": [
+        "rep-mys-a11d5739"
+      ],
+      "contributingReporters": [
+        "usr-cit-01"
+      ],
+      "initialReportedAt": "2026-11-17T13:54:20.310Z",
+      "updatedAt": "2026-11-17T13:54:20.310Z",
+      "aiExplanation": "Initial unverified citizen report received from Ananya Sharma. Geotagged within 16m."
+    },
+    {
+      "id": "inc-mys-3cab5adf",
+      "waterPointId": "wp-test-int-1794923783081",
+      "waterPointName": "Integration Test Standpost",
+      "waterPointLocation": {
+        "latitude": 12.308,
+        "longitude": 76.652,
+        "wardNumber": 6
+      },
+      "status": "SUSPECTED",
+      "severity": "LOW",
+      "category": "LOW_FLOW",
+      "title": "LOW FLOW reported at Integration Test Standpost",
+      "summary": "Low water flow observed during morning hours",
+      "reportCount": 1,
+      "reportIds": [
+        "rep-mys-05b97d29"
+      ],
+      "contributingReporters": [
+        "usr-cit-01"
+      ],
+      "initialReportedAt": "2026-11-17T13:56:23.148Z",
+      "updatedAt": "2026-11-17T13:56:23.148Z",
+      "aiExplanation": "Initial unverified citizen report received from Ananya Sharma. Geotagged within 16m."
+    },
+    {
+      "id": "inc-mys-3d290728",
+      "waterPointId": "wp-test-int-1794923966684",
+      "waterPointName": "Integration Test Standpost",
+      "waterPointLocation": {
+        "latitude": 12.308,
+        "longitude": 76.652,
+        "wardNumber": 6
+      },
+      "status": "SUSPECTED",
+      "severity": "LOW",
+      "category": "LOW_FLOW",
+      "title": "LOW FLOW reported at Integration Test Standpost",
+      "summary": "Low water flow observed during morning hours",
+      "reportCount": 1,
+      "reportIds": [
+        "rep-mys-06771a1f"
+      ],
+      "contributingReporters": [
+        "usr-cit-01"
+      ],
+      "initialReportedAt": "2026-11-17T13:59:26.761Z",
+      "updatedAt": "2026-11-17T13:59:26.761Z",
+      "aiExplanation": "Initial unverified citizen report received from Ananya Sharma. Geotagged within 16m."
+    },
+    {
+      "id": "inc-mys-436000ec",
+      "waterPointId": "wp-test-int-1794924086258",
+      "waterPointName": "Integration Test Standpost",
+      "waterPointLocation": {
+        "latitude": 12.308,
+        "longitude": 76.652,
+        "wardNumber": 6
+      },
+      "status": "SUSPECTED",
+      "severity": "LOW",
+      "category": "LOW_FLOW",
+      "title": "LOW FLOW reported at Integration Test Standpost",
+      "summary": "Low water flow observed during morning hours",
+      "reportCount": 1,
+      "reportIds": [
+        "rep-mys-5eadd7ea"
+      ],
+      "contributingReporters": [
+        "usr-cit-01"
+      ],
+      "initialReportedAt": "2026-11-17T14:01:26.331Z",
+      "updatedAt": "2026-11-17T14:01:26.331Z",
+      "aiExplanation": "Initial unverified citizen report received from Ananya Sharma. Geotagged within 16m."
+    },
+    {
+      "id": "inc-mys-45d0bd06",
+      "waterPointId": "wp-test-int-1794926831915",
+      "waterPointName": "Integration Test Standpost",
+      "waterPointLocation": {
+        "latitude": 12.308,
+        "longitude": 76.652,
+        "wardNumber": 6
+      },
+      "status": "SUSPECTED",
+      "severity": "LOW",
+      "category": "LOW_FLOW",
+      "title": "LOW FLOW reported at Integration Test Standpost",
+      "summary": "Low water flow observed during morning hours",
+      "reportCount": 1,
+      "reportIds": [
+        "rep-mys-4d97c542"
+      ],
+      "contributingReporters": [
+        "usr-cit-01"
+      ],
+      "initialReportedAt": "2026-11-17T14:47:12.013Z",
+      "updatedAt": "2026-11-17T14:47:12.013Z",
+      "aiExplanation": "Initial unverified citizen report received from Ananya Sharma. Geotagged within 16m."
+    },
+    {
+      "id": "inc-mys-d2a5cbfa",
+      "waterPointId": "wp-test-int-1794936414856",
+      "waterPointName": "Integration Test Standpost",
+      "waterPointLocation": {
+        "latitude": 12.308,
+        "longitude": 76.652,
+        "wardNumber": 6
+      },
+      "status": "SUSPECTED",
+      "severity": "LOW",
+      "category": "LOW_FLOW",
+      "title": "LOW FLOW reported at Integration Test Standpost",
+      "summary": "Low water flow observed during morning hours",
+      "reportCount": 1,
+      "reportIds": [
+        "rep-mys-12358ccb"
+      ],
+      "contributingReporters": [
+        "usr-cit-01"
+      ],
+      "initialReportedAt": "2026-11-17T17:26:54.880Z",
+      "updatedAt": "2026-11-17T17:26:54.880Z",
+      "aiExplanation": "Initial unverified citizen report received from Ananya Sharma. Geotagged within 16m."
+    },
+    {
+      "id": "inc-mys-7a07ba95",
+      "waterPointId": "wp-test-int-1795007229654",
+      "waterPointName": "Integration Test Standpost",
+      "waterPointLocation": {
+        "latitude": 12.308,
+        "longitude": 76.652,
+        "wardNumber": 6
+      },
+      "status": "SUSPECTED",
+      "severity": "LOW",
+      "category": "LOW_FLOW",
+      "title": "LOW FLOW reported at Integration Test Standpost",
+      "summary": "Low water flow observed during morning hours",
+      "reportCount": 1,
+      "reportIds": [
+        "rep-mys-d19f1417"
+      ],
+      "contributingReporters": [
+        "usr-cit-01"
+      ],
+      "initialReportedAt": "2026-11-18T13:07:09.707Z",
+      "updatedAt": "2026-11-18T13:07:09.707Z",
+      "aiExplanation": "Initial unverified citizen report received from Ananya Sharma. Geotagged within 16m."
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep-mys-001",
+      "waterPointId": "wp-mys-004",
+      "waterPointName": "Devaraja Market Sayyaji Rao Road Public Tap",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "LOW_FLOW",
+      "description": "Barely a trickle coming out since morning. People waiting in long line.",
+      "location": {
+        "latitude": 12.3116,
+        "longitude": 76.6512
+      },
+      "confidenceScore": 88,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "corroboratedIncidentId": "inc-mys-001",
+      "distanceFromWaterPointMeters": 24,
+      "createdAt": "2026-11-16T12:45:55.614Z"
+    },
+    {
+      "id": "rep-mys-002",
+      "waterPointId": "wp-mys-004",
+      "waterPointName": "Devaraja Market Sayyaji Rao Road Public Tap",
+      "reporterId": "usr-cit-02",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Praveen Hegde",
+      "category": "LOW_FLOW",
+      "description": "Confirmed low water pressure at Sayyaji Rao road entry tap.",
+      "location": {
+        "latitude": 12.3114,
+        "longitude": 76.6509
+      },
+      "confidenceScore": 92,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "corroboratedIncidentId": "inc-mys-001",
+      "distanceFromWaterPointMeters": 18,
+      "createdAt": "2026-11-16T13:45:55.614Z"
+    },
+    {
+      "id": "rep-mys-001",
+      "waterPointId": "wp-mys-004",
+      "waterPointName": "Devaraja Market Sayyaji Rao Road Public Tap",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "LOW_FLOW",
+      "description": "Barely a trickle coming out since morning. People waiting in long line.",
+      "location": {
+        "latitude": 12.3116,
+        "longitude": 76.6512
+      },
+      "confidenceScore": 88,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "corroboratedIncidentId": "inc-mys-001",
+      "distanceFromWaterPointMeters": 24,
+      "createdAt": "2026-11-16T12:45:55.943Z"
+    },
+    {
+      "id": "rep-mys-002",
+      "waterPointId": "wp-mys-004",
+      "waterPointName": "Devaraja Market Sayyaji Rao Road Public Tap",
+      "reporterId": "usr-cit-02",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Praveen Hegde",
+      "category": "LOW_FLOW",
+      "description": "Confirmed low water pressure at Sayyaji Rao road entry tap.",
+      "location": {
+        "latitude": 12.3114,
+        "longitude": 76.6509
+      },
+      "confidenceScore": 92,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "corroboratedIncidentId": "inc-mys-001",
+      "distanceFromWaterPointMeters": 18,
+      "createdAt": "2026-11-16T13:45:55.943Z"
+    },
+    {
+      "id": "rep-demo-001",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "NO_WATER",
+      "description": "Zero water flow from municipal tap this morning.",
+      "location": {
+        "latitude": 12.3022,
+        "longitude": 76.6342
+      },
+      "confidenceScore": 97,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-16T14:50:51.156Z"
+    },
+    {
+      "id": "rep-demo-002",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-02",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Praveen Hegde",
+      "category": "NO_WATER",
+      "description": "Confirmed, dry line across all taps.",
+      "location": {
+        "latitude": 12.302,
+        "longitude": 76.634
+      },
+      "confidenceScore": 92,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 20,
+      "createdAt": "2026-11-16T14:50:51.161Z"
+    },
+    {
+      "id": "rep-demo-001",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "NO_WATER",
+      "description": "Zero water flow from municipal tap this morning.",
+      "location": {
+        "latitude": 12.3022,
+        "longitude": 76.6342
+      },
+      "confidenceScore": 97,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-16T14:53:34.136Z"
+    },
+    {
+      "id": "rep-demo-002",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-02",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Praveen Hegde",
+      "category": "NO_WATER",
+      "description": "Confirmed, dry line across all taps.",
+      "location": {
+        "latitude": 12.302,
+        "longitude": 76.634
+      },
+      "confidenceScore": 92,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 20,
+      "createdAt": "2026-11-16T14:53:34.143Z"
+    },
+    {
+      "id": "rep-demo-001",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "NO_WATER",
+      "description": "Zero water flow from municipal tap this morning.",
+      "location": {
+        "latitude": 12.3022,
+        "longitude": 76.6342
+      },
+      "confidenceScore": 97,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-16T14:54:37.018Z"
+    },
+    {
+      "id": "rep-demo-002",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-02",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Praveen Hegde",
+      "category": "NO_WATER",
+      "description": "Confirmed, dry line across all taps.",
+      "location": {
+        "latitude": 12.302,
+        "longitude": 76.634
+      },
+      "confidenceScore": 92,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 20,
+      "createdAt": "2026-11-16T14:54:37.019Z"
+    },
+    {
+      "id": "rep-demo-001",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "NO_WATER",
+      "description": "Zero water flow from municipal tap this morning.",
+      "location": {
+        "latitude": 12.3022,
+        "longitude": 76.6342
+      },
+      "confidenceScore": 97,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-16T14:55:58.266Z"
+    },
+    {
+      "id": "rep-demo-002",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-02",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Praveen Hegde",
+      "category": "NO_WATER",
+      "description": "Confirmed, dry line across all taps.",
+      "location": {
+        "latitude": 12.302,
+        "longitude": 76.634
+      },
+      "confidenceScore": 92,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 20,
+      "createdAt": "2026-11-16T14:55:58.268Z"
+    },
+    {
+      "id": "rep-mys-4e61101c",
+      "waterPointId": "wp-mys-003",
+      "waterPointName": "Gokulam 3rd Stage Community RO Kiosk",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "LOW_FLOW",
+      "description": "Low water flow observed during morning hours",
+      "location": {
+        "latitude": 12.3276,
+        "longitude": 76.6299
+      },
+      "confidenceScore": 87,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-16T14:56:19.782Z"
+    },
+    {
+      "id": "rep-demo-001",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "NO_WATER",
+      "description": "Zero water flow from municipal tap this morning.",
+      "location": {
+        "latitude": 12.3022,
+        "longitude": 76.6342
+      },
+      "confidenceScore": 97,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-16T14:57:01.249Z"
+    },
+    {
+      "id": "rep-demo-002",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-02",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Praveen Hegde",
+      "category": "NO_WATER",
+      "description": "Confirmed, dry line across all taps.",
+      "location": {
+        "latitude": 12.302,
+        "longitude": 76.634
+      },
+      "confidenceScore": 92,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 20,
+      "createdAt": "2026-11-16T14:57:01.251Z"
+    },
+    {
+      "id": "rep-demo-001",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "NO_WATER",
+      "description": "Zero water flow from municipal tap this morning.",
+      "location": {
+        "latitude": 12.3022,
+        "longitude": 76.6342
+      },
+      "confidenceScore": 97,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-16T14:57:27.682Z"
+    },
+    {
+      "id": "rep-demo-002",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-02",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Praveen Hegde",
+      "category": "NO_WATER",
+      "description": "Confirmed, dry line across all taps.",
+      "location": {
+        "latitude": 12.302,
+        "longitude": 76.634
+      },
+      "confidenceScore": 92,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 20,
+      "createdAt": "2026-11-16T14:57:27.684Z"
+    },
+    {
+      "id": "rep-demo-001",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "NO_WATER",
+      "description": "Zero water flow from municipal tap this morning.",
+      "location": {
+        "latitude": 12.3022,
+        "longitude": 76.6342
+      },
+      "confidenceScore": 97,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-16T14:58:34.434Z"
+    },
+    {
+      "id": "rep-demo-002",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-02",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Praveen Hegde",
+      "category": "NO_WATER",
+      "description": "Confirmed, dry line across all taps.",
+      "location": {
+        "latitude": 12.302,
+        "longitude": 76.634
+      },
+      "confidenceScore": 92,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 20,
+      "createdAt": "2026-11-16T14:58:34.436Z"
+    },
+    {
+      "id": "rep-mys-f8df74fe",
+      "waterPointId": "wp-mys-005",
+      "waterPointName": "Kuvempunagar Bus Complex Water ATM",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "LOW_FLOW",
+      "description": "Low water flow observed during morning hours",
+      "location": {
+        "latitude": 12.2881,
+        "longitude": 76.6266
+      },
+      "confidenceScore": 87,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-16T14:58:35.073Z"
+    },
+    {
+      "id": "rep-demo-001",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "NO_WATER",
+      "description": "Zero water flow from municipal tap this morning.",
+      "location": {
+        "latitude": 12.3022,
+        "longitude": 76.6342
+      },
+      "confidenceScore": 97,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-16T17:18:48.977Z"
+    },
+    {
+      "id": "rep-demo-002",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-02",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Praveen Hegde",
+      "category": "NO_WATER",
+      "description": "Confirmed, dry line across all taps.",
+      "location": {
+        "latitude": 12.302,
+        "longitude": 76.634
+      },
+      "confidenceScore": 92,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 20,
+      "createdAt": "2026-11-16T17:18:48.979Z"
+    },
+    {
+      "id": "rep-demo-001",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "NO_WATER",
+      "description": "Zero water flow from municipal tap this morning.",
+      "location": {
+        "latitude": 12.3022,
+        "longitude": 76.6342
+      },
+      "confidenceScore": 97,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-16T17:20:20.317Z"
+    },
+    {
+      "id": "rep-demo-002",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-02",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Praveen Hegde",
+      "category": "NO_WATER",
+      "description": "Confirmed, dry line across all taps.",
+      "location": {
+        "latitude": 12.302,
+        "longitude": 76.634
+      },
+      "confidenceScore": 92,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 20,
+      "createdAt": "2026-11-16T17:20:20.323Z"
+    },
+    {
+      "id": "rep-mys-3eed68d1",
+      "waterPointId": "wp-test-int-1794849623086",
+      "waterPointName": "Integration Test Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "LOW_FLOW",
+      "description": "Low water flow observed during morning hours",
+      "location": {
+        "latitude": 12.3081,
+        "longitude": 76.6521
+      },
+      "confidenceScore": 82,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-16T17:20:23.169Z"
+    },
+    {
+      "id": "rep-demo-001",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "NO_WATER",
+      "description": "Zero water flow from municipal tap this morning.",
+      "location": {
+        "latitude": 12.3022,
+        "longitude": 76.6342
+      },
+      "confidenceScore": 97,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-17T13:18:01.886Z"
+    },
+    {
+      "id": "rep-demo-002",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-02",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Praveen Hegde",
+      "category": "NO_WATER",
+      "description": "Confirmed, dry line across all taps.",
+      "location": {
+        "latitude": 12.302,
+        "longitude": 76.634
+      },
+      "confidenceScore": 92,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 20,
+      "createdAt": "2026-11-17T13:18:01.896Z"
+    },
+    {
+      "id": "rep-mys-2878502c",
+      "waterPointId": "wp-test-int-1794921483842",
+      "waterPointName": "Integration Test Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "LOW_FLOW",
+      "description": "Low water flow observed during morning hours",
+      "location": {
+        "latitude": 12.3081,
+        "longitude": 76.6521
+      },
+      "confidenceScore": 82,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-17T13:18:03.965Z"
+    },
+    {
+      "id": "rep-demo-001",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "NO_WATER",
+      "description": "Zero water flow from municipal tap this morning.",
+      "location": {
+        "latitude": 12.3022,
+        "longitude": 76.6342
+      },
+      "confidenceScore": 97,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-17T13:37:34.483Z"
+    },
+    {
+      "id": "rep-demo-002",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-02",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Praveen Hegde",
+      "category": "NO_WATER",
+      "description": "Confirmed, dry line across all taps.",
+      "location": {
+        "latitude": 12.302,
+        "longitude": 76.634
+      },
+      "confidenceScore": 92,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 20,
+      "createdAt": "2026-11-17T13:37:34.485Z"
+    },
+    {
+      "id": "rep-demo-001",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "NO_WATER",
+      "description": "Zero water flow from municipal tap this morning.",
+      "location": {
+        "latitude": 12.3022,
+        "longitude": 76.6342
+      },
+      "confidenceScore": 97,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-17T13:53:02.265Z"
+    },
+    {
+      "id": "rep-demo-002",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-02",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Praveen Hegde",
+      "category": "NO_WATER",
+      "description": "Confirmed, dry line across all taps.",
+      "location": {
+        "latitude": 12.302,
+        "longitude": 76.634
+      },
+      "confidenceScore": 92,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 20,
+      "createdAt": "2026-11-17T13:53:02.267Z"
+    },
+    {
+      "id": "rep-mys-4d213558",
+      "waterPointId": "wp-test-int-1794923583328",
+      "waterPointName": "Integration Test Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "LOW_FLOW",
+      "description": "Low water flow observed during morning hours",
+      "location": {
+        "latitude": 12.3081,
+        "longitude": 76.6521
+      },
+      "confidenceScore": 82,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-17T13:53:03.392Z"
+    },
+    {
+      "id": "rep-demo-001",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "NO_WATER",
+      "description": "Zero water flow from municipal tap this morning.",
+      "location": {
+        "latitude": 12.3022,
+        "longitude": 76.6342
+      },
+      "confidenceScore": 97,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-17T13:54:19.469Z"
+    },
+    {
+      "id": "rep-demo-002",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-02",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Praveen Hegde",
+      "category": "NO_WATER",
+      "description": "Confirmed, dry line across all taps.",
+      "location": {
+        "latitude": 12.302,
+        "longitude": 76.634
+      },
+      "confidenceScore": 92,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 20,
+      "createdAt": "2026-11-17T13:54:19.471Z"
+    },
+    {
+      "id": "rep-mys-a11d5739",
+      "waterPointId": "wp-test-int-1794923660247",
+      "waterPointName": "Integration Test Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "LOW_FLOW",
+      "description": "Low water flow observed during morning hours",
+      "location": {
+        "latitude": 12.3081,
+        "longitude": 76.6521
+      },
+      "confidenceScore": 82,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-17T13:54:20.310Z"
+    },
+    {
+      "id": "rep-demo-001",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "NO_WATER",
+      "description": "Zero water flow from municipal tap this morning.",
+      "location": {
+        "latitude": 12.3022,
+        "longitude": 76.6342
+      },
+      "confidenceScore": 97,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-17T13:56:22.221Z"
+    },
+    {
+      "id": "rep-demo-002",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-02",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Praveen Hegde",
+      "category": "NO_WATER",
+      "description": "Confirmed, dry line across all taps.",
+      "location": {
+        "latitude": 12.302,
+        "longitude": 76.634
+      },
+      "confidenceScore": 92,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 20,
+      "createdAt": "2026-11-17T13:56:22.223Z"
+    },
+    {
+      "id": "rep-mys-05b97d29",
+      "waterPointId": "wp-test-int-1794923783081",
+      "waterPointName": "Integration Test Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "LOW_FLOW",
+      "description": "Low water flow observed during morning hours",
+      "location": {
+        "latitude": 12.3081,
+        "longitude": 76.6521
+      },
+      "confidenceScore": 82,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-17T13:56:23.148Z"
+    },
+    {
+      "id": "rep-demo-001",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "NO_WATER",
+      "description": "Zero water flow from municipal tap this morning.",
+      "location": {
+        "latitude": 12.3022,
+        "longitude": 76.6342
+      },
+      "confidenceScore": 97,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-17T13:59:25.963Z"
+    },
+    {
+      "id": "rep-demo-002",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-02",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Praveen Hegde",
+      "category": "NO_WATER",
+      "description": "Confirmed, dry line across all taps.",
+      "location": {
+        "latitude": 12.302,
+        "longitude": 76.634
+      },
+      "confidenceScore": 92,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 20,
+      "createdAt": "2026-11-17T13:59:25.966Z"
+    },
+    {
+      "id": "rep-mys-06771a1f",
+      "waterPointId": "wp-test-int-1794923966684",
+      "waterPointName": "Integration Test Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "LOW_FLOW",
+      "description": "Low water flow observed during morning hours",
+      "location": {
+        "latitude": 12.3081,
+        "longitude": 76.6521
+      },
+      "confidenceScore": 82,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-17T13:59:26.761Z"
+    },
+    {
+      "id": "rep-demo-001",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "NO_WATER",
+      "description": "Zero water flow from municipal tap this morning.",
+      "location": {
+        "latitude": 12.3022,
+        "longitude": 76.6342
+      },
+      "confidenceScore": 97,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-17T14:01:25.313Z"
+    },
+    {
+      "id": "rep-demo-002",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-02",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Praveen Hegde",
+      "category": "NO_WATER",
+      "description": "Confirmed, dry line across all taps.",
+      "location": {
+        "latitude": 12.302,
+        "longitude": 76.634
+      },
+      "confidenceScore": 92,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 20,
+      "createdAt": "2026-11-17T14:01:25.316Z"
+    },
+    {
+      "id": "rep-mys-5eadd7ea",
+      "waterPointId": "wp-test-int-1794924086258",
+      "waterPointName": "Integration Test Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "LOW_FLOW",
+      "description": "Low water flow observed during morning hours",
+      "location": {
+        "latitude": 12.3081,
+        "longitude": 76.6521
+      },
+      "confidenceScore": 82,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-17T14:01:26.331Z"
+    },
+    {
+      "id": "rep-demo-001",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "NO_WATER",
+      "description": "Zero water flow from municipal tap this morning.",
+      "location": {
+        "latitude": 12.3022,
+        "longitude": 76.6342
+      },
+      "confidenceScore": 97,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-17T14:47:09.452Z"
+    },
+    {
+      "id": "rep-demo-002",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-02",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Praveen Hegde",
+      "category": "NO_WATER",
+      "description": "Confirmed, dry line across all taps.",
+      "location": {
+        "latitude": 12.302,
+        "longitude": 76.634
+      },
+      "confidenceScore": 92,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 20,
+      "createdAt": "2026-11-17T14:47:09.459Z"
+    },
+    {
+      "id": "rep-mys-4d97c542",
+      "waterPointId": "wp-test-int-1794926831915",
+      "waterPointName": "Integration Test Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "LOW_FLOW",
+      "description": "Low water flow observed during morning hours",
+      "location": {
+        "latitude": 12.3081,
+        "longitude": 76.6521
+      },
+      "confidenceScore": 82,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-17T14:47:12.013Z"
+    },
+    {
+      "id": "rep-demo-001",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "NO_WATER",
+      "description": "Zero water flow from municipal tap this morning.",
+      "location": {
+        "latitude": 12.3022,
+        "longitude": 76.6342
+      },
+      "confidenceScore": 97,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-17T17:25:01.886Z"
+    },
+    {
+      "id": "rep-demo-002",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-02",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Praveen Hegde",
+      "category": "NO_WATER",
+      "description": "Confirmed, dry line across all taps.",
+      "location": {
+        "latitude": 12.302,
+        "longitude": 76.634
+      },
+      "confidenceScore": 92,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 20,
+      "createdAt": "2026-11-17T17:25:01.886Z"
+    },
+    {
+      "id": "rep-demo-001",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "NO_WATER",
+      "description": "Zero water flow from municipal tap this morning.",
+      "location": {
+        "latitude": 12.3022,
+        "longitude": 76.6342
+      },
+      "confidenceScore": 97,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-17T17:26:54.298Z"
+    },
+    {
+      "id": "rep-demo-002",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-02",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Praveen Hegde",
+      "category": "NO_WATER",
+      "description": "Confirmed, dry line across all taps.",
+      "location": {
+        "latitude": 12.302,
+        "longitude": 76.634
+      },
+      "confidenceScore": 92,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 20,
+      "createdAt": "2026-11-17T17:26:54.298Z"
+    },
+    {
+      "id": "rep-mys-12358ccb",
+      "waterPointId": "wp-test-int-1794936414856",
+      "waterPointName": "Integration Test Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "LOW_FLOW",
+      "description": "Low water flow observed during morning hours",
+      "location": {
+        "latitude": 12.3081,
+        "longitude": 76.6521
+      },
+      "confidenceScore": 82,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-17T17:26:54.880Z"
+    },
+    {
+      "id": "rep-demo-001",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "NO_WATER",
+      "description": "Zero water flow from municipal tap this morning.",
+      "location": {
+        "latitude": 12.3022,
+        "longitude": 76.6342
+      },
+      "confidenceScore": 97,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-18T13:07:08.580Z"
+    },
+    {
+      "id": "rep-demo-002",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "reporterId": "usr-cit-02",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Praveen Hegde",
+      "category": "NO_WATER",
+      "description": "Confirmed, dry line across all taps.",
+      "location": {
+        "latitude": 12.302,
+        "longitude": 76.634
+      },
+      "confidenceScore": 92,
+      "status": "CORROBORATED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 20,
+      "createdAt": "2026-11-18T13:07:08.580Z"
+    },
+    {
+      "id": "rep-mys-d19f1417",
+      "waterPointId": "wp-test-int-1795007229654",
+      "waterPointName": "Integration Test Standpost",
+      "reporterId": "usr-cit-01",
+      "reporterRole": "CITIZEN",
+      "reporterName": "Ananya Sharma",
+      "category": "LOW_FLOW",
+      "description": "Low water flow observed during morning hours",
+      "location": {
+        "latitude": 12.3081,
+        "longitude": 76.6521
+      },
+      "confidenceScore": 82,
+      "status": "SUBMITTED",
+      "isDuplicate": false,
+      "distanceFromWaterPointMeters": 16,
+      "createdAt": "2026-11-18T13:07:09.707Z"
+    }
+  ],
+  "verifications": [
+    {
+      "id": "ver-mys-001",
+      "waterPointId": "wp-mys-001",
+      "verifierId": "usr-field-01",
+      "verifierName": "Ramesh Gowda (Zone 1 Field Tech)",
+      "verifierRole": "FIELD_WORKER",
+      "method": "PHYSICAL_INSPECTION",
+      "isWaterFlowing": true,
+      "flowRateRating": "NORMAL",
+      "latitude": 12.3052,
+      "longitude": 76.6552,
+      "notes": "RO filtration system inspected. TDS measured at 120 ppm (well within BIS 10500 drinking standards). Flow rate 8.5 L/min.",
+      "timestamp": "2026-11-15T14:45:55.614Z"
+    },
+    {
+      "id": "ver-mys-001",
+      "waterPointId": "wp-mys-001",
+      "verifierId": "usr-field-01",
+      "verifierName": "Ramesh Gowda (Zone 1 Field Tech)",
+      "verifierRole": "FIELD_WORKER",
+      "method": "PHYSICAL_INSPECTION",
+      "isWaterFlowing": true,
+      "flowRateRating": "NORMAL",
+      "latitude": 12.3052,
+      "longitude": 76.6552,
+      "notes": "RO filtration system inspected. TDS measured at 120 ppm (well within BIS 10500 drinking standards). Flow rate 8.5 L/min.",
+      "timestamp": "2026-11-15T14:45:55.943Z"
+    }
+  ],
+  "maintenanceJobs": [
+    {
+      "id": "job-mys-001",
+      "incidentId": "inc-mys-002",
+      "waterPointId": "wp-mys-008",
+      "waterPointName": "Bannimantap Torch Light Ground Public Tap",
+      "assignedWorkerId": "usr-field-02",
+      "assignedWorkerName": "Suresh Kumar (Zone 2 Field Tech)",
+      "status": "IN_PROGRESS",
+      "priority": "HIGH",
+      "notes": "Replacing broken tap head and Teflon seal ring to halt pipe leakage.",
+      "scheduledDate": "2026-11-16",
+      "startedAt": "2026-11-16T12:45:55.943Z",
+      "createdAt": "2026-11-15T14:45:55.943Z",
+      "updatedAt": "2026-11-16T12:45:55.943Z"
+    },
+    {
+      "id": "job-demo-001",
+      "incidentId": "inc-demo-001",
+      "waterPointId": "wp-mys-002",
+      "waterPointName": "Saraswathipuram 1st Main Standpost",
+      "assignedWorkerId": "usr-field-01",
+      "assignedWorkerName": "Ramesh Gowda (Zone 1 Field Tech)",
+      "status": "COMPLETED",
+      "priority": "HIGH",
+      "notes": "Valve core replaced and pressurized.",
+      "scheduledDate": "2026-11-18",
+      "createdAt": "2026-11-18T13:07:08.580Z",
+      "updatedAt": "2026-11-18T13:07:08.581Z",
+      "completedAt": "2026-11-18T13:07:08.581Z"
+    }
+  ],
+  "restorationProofs": [
+    {
+      "id": "rst-mys-001",
+      "incidentId": "inc-mys-002",
+      "maintenanceJobId": "job-mys-001",
+      "waterPointId": "wp-mys-008",
+      "status": "PENDING_EVIDENCE",
+      "observationsRequired": 2,
+      "observations": [],
+      "verificationConfidence": 0,
+      "createdAt": "2026-11-15T14:45:55.943Z",
+      "updatedAt": "2026-11-15T14:45:55.943Z"
+    },
+    {
+      "id": "rst-demo-001",
+      "incidentId": "inc-demo-001",
+      "maintenanceJobId": "job-demo-001",
+      "waterPointId": "wp-mys-002",
+      "status": "RESTORED_VERIFIED",
+      "observationsRequired": 2,
+      "observations": [
+        {
+          "observerId": "usr-field-01",
+          "observerName": "Ramesh Gowda (Zone 1 Field Tech)",
+          "observerRole": "FIELD_WORKER",
+          "isWaterFlowing": true,
+          "pressureSufficient": true,
+          "latitude": 12.3021,
+          "longitude": 76.6341,
+          "distanceMeters": 5,
+          "timestamp": "2026-11-18T13:07:08.581Z"
+        },
+        {
+          "observerId": "usr-cit-01",
+          "observerName": "Ananya Sharma",
+          "observerRole": "CITIZEN",
+          "isWaterFlowing": true,
+          "pressureSufficient": true,
+          "latitude": 12.3021,
+          "longitude": 76.6341,
+          "distanceMeters": 8,
+          "timestamp": "2026-11-18T13:07:08.581Z"
+        }
+      ],
+      "verificationConfidence": 10,
+      "createdAt": "2026-11-18T13:07:08.581Z",
+      "updatedAt": "2026-11-18T13:07:08.581Z",
+      "restoredAt": "2026-11-18T13:07:08.581Z"
+    }
+  ],
+  "dataSources": [
+    {
+      "id": "src-osm",
+      "name": "OpenStreetMap Overpass Geospatial Discovery",
+      "type": "OPENSTREETMAP",
+      "provider": "OpenStreetMap Foundation (Overpass API)",
+      "status": "HEALTHY",
+      "lastSyncedAt": "2026-11-15T14:45:55.614Z",
+      "recordCount": 42,
+      "freshnessMinutes": 180,
+      "accuracyEstimate": "Candidate discovery level; requires civic verification"
+    },
+    {
+      "id": "src-citizen",
+      "name": "Citizen Real-Time Ground Submissions",
+      "type": "CITIZEN_REPORTS",
+      "provider": "NEERTRACE Citizen Mobile Web App",
+      "status": "HEALTHY",
+      "lastSyncedAt": "2026-11-16T14:45:55.645Z",
+      "recordCount": 154,
+      "freshnessMinutes": 2,
+      "accuracyEstimate": "Multi-signal corroborated via NRIE engine"
+    },
+    {
+      "id": "src-field",
+      "name": "Mysuru City Corporation Field Inspection Audits",
+      "type": "FIELD_INSPECTION",
+      "provider": "Authorized Field Technician Inspections",
+      "status": "HEALTHY",
+      "lastSyncedAt": "2026-11-15T14:45:55.614Z",
+      "recordCount": 88,
+      "freshnessMinutes": 60,
+      "accuracyEstimate": "100% verified ground truth with photo & GPS proof"
+    },
+    {
+      "id": "src-iot",
+      "name": "Smart Kiosk Ultrasonic Flow & Pressure Telemetry",
+      "type": "IOT_TELEMETRY",
+      "provider": "Kiosk Embedded Sensor Array",
+      "status": "HEALTHY",
+      "lastSyncedAt": "2026-11-16T14:45:55.645Z",
+      "recordCount": 1240,
+      "freshnessMinutes": 5,
+      "accuracyEstimate": "Direct calibrated continuous telemetry"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "aud-978cee4c",
+      "actorId": "usr-admin-01",
+      "actorName": "Dr. Rajesh Rao (Super Administrator)",
+      "actorRole": "SUPER_ADMIN",
+      "action": "CREATE_WATER_POINT",
+      "targetType": "WATER_POINT",
+      "targetId": "wp-mys-a7e22e",
+      "details": {
+        "name": "Kukkarahalli Lake North Standpost",
+        "uniqueCode": "MYS-W02-WP-MYS"
+      },
+      "timestamp": "2026-11-18T13:07:09.691Z"
+    },
+    {
+      "id": "aud-5afbf774",
+      "actorId": "usr-admin-01",
+      "actorName": "Dr. Rajesh Rao (Super Administrator)",
+      "actorRole": "SUPER_ADMIN",
+      "action": "CREATE_WATER_POINT",
+      "targetType": "WATER_POINT",
+      "targetId": "wp-mys-89d71c",
+      "details": {
+        "name": "Kukkarahalli Lake North Standpost",
+        "uniqueCode": "MYS-W02-WP-MYS"
+      },
+      "timestamp": "2026-11-17T17:26:54.866Z"
+    },
+    {
+      "id": "aud-02a186f3",
+      "actorId": "usr-admin-01",
+      "actorName": "Dr. Rajesh Rao (Super Administrator)",
+      "actorRole": "SUPER_ADMIN",
+      "action": "CREATE_WATER_POINT",
+      "targetType": "WATER_POINT",
+      "targetId": "wp-mys-af2149",
+      "details": {
+        "name": "Kukkarahalli Lake North Standpost",
+        "uniqueCode": "MYS-W02-WP-MYS"
+      },
+      "timestamp": "2026-11-17T14:47:11.983Z"
+    },
+    {
+      "id": "aud-ff8a949e",
+      "actorId": "usr-admin-01",
+      "actorName": "Dr. Rajesh Rao (Super Administrator)",
+      "actorRole": "SUPER_ADMIN",
+      "action": "CREATE_WATER_POINT",
+      "targetType": "WATER_POINT",
+      "targetId": "wp-mys-7b81e2",
+      "details": {
+        "name": "Kukkarahalli Lake North Standpost",
+        "uniqueCode": "MYS-W02-WP-MYS"
+      },
+      "timestamp": "2026-11-17T14:01:26.316Z"
+    },
+    {
+      "id": "aud-45720a44",
+      "actorId": "usr-admin-01",
+      "actorName": "Dr. Rajesh Rao (Super Administrator)",
+      "actorRole": "SUPER_ADMIN",
+      "action": "CREATE_WATER_POINT",
+      "targetType": "WATER_POINT",
+      "targetId": "wp-mys-3cac62",
+      "details": {
+        "name": "Kukkarahalli Lake North Standpost",
+        "uniqueCode": "MYS-W02-WP-MYS"
+      },
+      "timestamp": "2026-11-17T13:59:26.741Z"
+    },
+    {
+      "id": "aud-e814748a",
+      "actorId": "usr-admin-01",
+      "actorName": "Dr. Rajesh Rao (Super Administrator)",
+      "actorRole": "SUPER_ADMIN",
+      "action": "CREATE_WATER_POINT",
+      "targetType": "WATER_POINT",
+      "targetId": "wp-mys-12f9f1",
+      "details": {
+        "name": "Kukkarahalli Lake North Standpost",
+        "uniqueCode": "MYS-W02-WP-MYS"
+      },
+      "timestamp": "2026-11-17T13:56:23.124Z"
+    },
+    {
+      "id": "aud-4944fe29",
+      "actorId": "usr-admin-01",
+      "actorName": "Dr. Rajesh Rao (Super Administrator)",
+      "actorRole": "SUPER_ADMIN",
+      "action": "CREATE_WATER_POINT",
+      "targetType": "WATER_POINT",
+      "targetId": "wp-mys-15d971",
+      "details": {
+        "name": "Kukkarahalli Lake North Standpost",
+        "uniqueCode": "MYS-W02-WP-MYS"
+      },
+      "timestamp": "2026-11-17T13:54:20.285Z"
+    },
+    {
+      "id": "aud-96684f9a",
+      "actorId": "usr-admin-01",
+      "actorName": "Dr. Rajesh Rao (Super Administrator)",
+      "actorRole": "SUPER_ADMIN",
+      "action": "CREATE_WATER_POINT",
+      "targetType": "WATER_POINT",
+      "targetId": "wp-mys-e7941e",
+      "details": {
+        "name": "Kukkarahalli Lake North Standpost",
+        "uniqueCode": "MYS-W02-WP-MYS"
+      },
+      "timestamp": "2026-11-17T13:53:03.381Z"
+    },
+    {
+      "id": "aud-2723d52b",
+      "actorId": "usr-admin-01",
+      "actorName": "Dr. Rajesh Rao (Super Administrator)",
+      "actorRole": "SUPER_ADMIN",
+      "action": "CREATE_WATER_POINT",
+      "targetType": "WATER_POINT",
+      "targetId": "wp-mys-5faa67",
+      "details": {
+        "name": "Kukkarahalli Lake North Standpost",
+        "uniqueCode": "MYS-W02-WP-MYS"
+      },
+      "timestamp": "2026-11-17T13:18:03.914Z"
+    },
+    {
+      "id": "aud-69473459",
+      "actorId": "usr-admin-01",
+      "actorName": "Dr. Rajesh Rao (Super Administrator)",
+      "actorRole": "SUPER_ADMIN",
+      "action": "CREATE_WATER_POINT",
+      "targetType": "WATER_POINT",
+      "targetId": "wp-mys-538c92",
+      "details": {
+        "name": "Kukkarahalli Lake North Standpost",
+        "uniqueCode": "MYS-W02-WP-MYS"
+      },
+      "timestamp": "2026-11-16T17:20:23.144Z"
+    },
+    {
+      "id": "aud-f3a998e1",
+      "actorId": "usr-admin-01",
+      "actorName": "Dr. Rajesh Rao (Super Administrator)",
+      "actorRole": "SUPER_ADMIN",
+      "action": "CREATE_WATER_POINT",
+      "targetType": "WATER_POINT",
+      "targetId": "wp-mys-e02003",
+      "details": {
+        "name": "Kukkarahalli Lake North Standpost",
+        "uniqueCode": "MYS-W02-WP-MYS"
+      },
+      "timestamp": "2026-11-16T17:18:51.139Z"
+    },
+    {
+      "id": "aud-57f11bc4",
+      "actorId": "usr-admin-01",
+      "actorName": "Dr. Rajesh Rao (Super Administrator)",
+      "actorRole": "SUPER_ADMIN",
+      "action": "CREATE_WATER_POINT",
+      "targetType": "WATER_POINT",
+      "targetId": "wp-mys-584495",
+      "details": {
+        "name": "Kukkarahalli Lake North Standpost",
+        "uniqueCode": "MYS-W02-WP-MYS"
+      },
+      "timestamp": "2026-11-16T14:58:35.057Z"
+    },
+    {
+      "id": "aud-df94cca9",
+      "actorId": "usr-admin-01",
+      "actorName": "Dr. Rajesh Rao (Super Administrator)",
+      "actorRole": "SUPER_ADMIN",
+      "action": "CREATE_WATER_POINT",
+      "targetType": "WATER_POINT",
+      "targetId": "wp-mys-932d44",
+      "details": {
+        "name": "Kukkarahalli Lake North Standpost",
+        "uniqueCode": "MYS-W02-WP-MYS"
+      },
+      "timestamp": "2026-11-16T14:57:30.478Z"
+    },
+    {
+      "id": "aud-a3a0a008",
+      "actorId": "usr-admin-01",
+      "actorName": "Dr. Rajesh Rao (Super Administrator)",
+      "actorRole": "SUPER_ADMIN",
+      "action": "CREATE_WATER_POINT",
+      "targetType": "WATER_POINT",
+      "targetId": "wp-mys-f86cff",
+      "details": {
+        "name": "Kukkarahalli Lake North Standpost",
+        "uniqueCode": "MYS-W02-WP-MYS"
+      },
+      "timestamp": "2026-11-16T14:56:19.775Z"
+    },
+    {
+      "id": "aud-mys-001",
+      "actorId": "usr-admin-01",
+      "actorName": "Dr. Rajesh Rao",
+      "actorRole": "SUPER_ADMIN",
+      "action": "SYSTEM_INITIALIZATION",
+      "targetType": "SYSTEM",
+      "targetId": "neertrace-core",
+      "details": {
+        "message": "Mysuru Pilot platform initialized with 10 verified points across 15 wards."
+      },
+      "timestamp": "2026-11-14T14:45:55.614Z"
+    },
+    {
+      "id": "aud-mys-002",
+      "actorId": "usr-ops-01",
+      "actorName": "Kavitha Patil",
+      "actorRole": "OPERATIONS_MANAGER",
+      "action": "INCIDENT_DISPATCH",
+      "targetType": "INCIDENT",
+      "targetId": "inc-mys-002",
+      "details": {
+        "assignedWorker": "Suresh Kumar",
+        "priority": "HIGH"
+      },
+      "timestamp": "2026-11-15T14:45:55.614Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-001",
+      "userId": "usr-field-02",
+      "role": "FIELD_WORKER",
+      "title": "New Maintenance Assignment",
+      "message": "You have been dispatched to Bannimantap Standpost (inc-mys-002) for valve replacement.",
+      "type": "ASSIGNMENT",
+      "linkUrl": "/field/inc-mys-002",
+      "isRead": false,
+      "createdAt": "2026-11-15T14:45:55.614Z"
+    },
+    {
+      "id": "notif-002",
+      "userId": "usr-ops-01",
+      "role": "OPERATIONS_MANAGER",
+      "title": "Corroborated Low-Flow Anomaly",
+      "message": "Devaraja Market Tap corroborated by 2 citizen reports. Review required.",
+      "type": "ALERT",
+      "linkUrl": "/dashboard",
+      "isRead": false,
+      "createdAt": "2026-11-16T13:45:55.614Z"
+    }
+  ],
+  "assistantConversations": [
+    {
+      "id": "conv_941f892d-0ea",
+      "userId": "usr-cit-01",
+      "title": "What is the status of Chamundipuram RO Plant?",
+      "language": "en",
+      "createdAt": "2026-11-18T13:43:49.958Z",
+      "updatedAt": "2026-11-18T13:43:53.935Z",
+      "messageCount": 6
+    },
+    {
+      "id": "conv_e3eb688b-b38",
+      "userId": "guest_public_session",
+      "title": "Chamundipuram water status",
+      "language": "en",
+      "createdAt": "2026-11-17T15:03:15.317Z",
+      "updatedAt": "2026-11-17T15:03:15.488Z",
+      "messageCount": 2
+    }
+  ],
+  "assistantMessages": [
+    {
+      "id": "msg_3c0e6d8e-1f9",
+      "conversationId": "conv_e3eb688b-b38",
+      "role": "user",
+      "content": "Chamundipuram water status",
+      "createdAt": "2026-11-17T15:03:15.322Z"
+    },
+    {
+      "id": "msg_1c1d7c9d-3de",
+      "conversationId": "conv_e3eb688b-b38",
+      "role": "assistant",
+      "content": "Here is the verified status for **Mysore Palace North Gate RO Kiosk** (MYS-W01-RO-001):\n- **Current Operational Status:** OPERATIONAL\n- **Water Reliability Score (NRIE):** 94/100 (Confidence: HIGH)\n- **Location:** Ward 1, North Gate, Palace Grounds, Chamundipuram\n- **Verification Level:** Verified by field team (Last updated: 15/11/2026, 8:15:55 pm)\n- **Infrastructure Category:** COMMUNITY_RO_KIOSK\n\n*Note: Data confirmed against Mysuru City Corporation municipal infrastructure records.*",
+      "citations": [
+        {
+          "waterPointId": "wp-mys-001",
+          "name": "Mysore Palace North Gate RO Kiosk",
+          "status": "OPERATIONAL",
+          "reliabilityScore": 94
+        }
+      ],
+      "suggestedQuestions": [
+        "What is the status of Chamundipuram RO Plant?",
+        "Is water available in Ward 7?",
+        "How do I report a water failure?",
+        "How is the Water Reliability Score calculated?"
+      ],
+      "createdAt": "2026-11-17T15:03:15.488Z"
+    },
+    {
+      "id": "msg_dfac77fa-acc",
+      "conversationId": "conv_941f892d-0ea",
+      "role": "user",
+      "content": "What is the status of Chamundipuram RO Plant?",
+      "createdAt": "2026-11-18T13:43:49.959Z"
+    },
+    {
+      "id": "msg_88869afc-cb2",
+      "conversationId": "conv_941f892d-0ea",
+      "role": "assistant",
+      "content": "Here is the verified status for **Mysore Palace North Gate RO Kiosk** (MYS-W01-RO-001):\n- **Current Operational Status:** OPERATIONAL\n- **Water Reliability Score (NRIE):** 94/100 (Confidence: HIGH)\n- **Location:** Ward 1, North Gate, Palace Grounds, Chamundipuram\n- **Verification Level:** Verified by field team (Last updated: 15/11/2026, 8:15:55 pm)\n- **Infrastructure Category:** COMMUNITY_RO_KIOSK\n\n*Note: Data confirmed against Mysuru City Corporation municipal infrastructure records.*",
+      "citations": [
+        {
+          "waterPointId": "wp-mys-001",
+          "name": "Mysore Palace North Gate RO Kiosk",
+          "status": "OPERATIONAL",
+          "reliabilityScore": 94
+        }
+      ],
+      "suggestedQuestions": [
+        "What is the status of Chamundipuram RO Plant?",
+        "Is water available in Ward 7?",
+        "How do I report a water failure?",
+        "How is the Water Reliability Score calculated?"
+      ],
+      "createdAt": "2026-11-18T13:43:50.027Z"
+    },
+    {
+      "id": "msg_07fefb44-3a7",
+      "conversationId": "conv_941f892d-0ea",
+      "role": "user",
+      "content": "Is water available in Ward 7?",
+      "createdAt": "2026-11-18T13:43:51.962Z"
+    },
+    {
+      "id": "msg_1b966734-337",
+      "conversationId": "conv_941f892d-0ea",
+      "role": "assistant",
+      "content": "Hello! I am **NEERTRACE AI**, your real-time civic drinking-water intelligence assistant for Mysuru, Karnataka.\n\n**Mysuru Pilot Operational Overview:**\n- **Monitored Water Points:** 34 (across Wards 1 to 15)\n- **Currently Operational:** 32 points\n- **Degraded or Under Maintenance:** 2 points\n- **Suspected Failure Reports Pending Verification:** 12\n- **Network Reliability Index:** 75/100\n\nHow can I assist you today? You can ask about a specific water point, check ward status, or learn how to report an issue.",
+      "suggestedQuestions": [
+        "What is the status of Chamundipuram RO Plant?",
+        "Is water available in Ward 7?",
+        "How do I report a water failure?",
+        "How is the Water Reliability Score calculated?"
+      ],
+      "createdAt": "2026-11-18T13:43:51.963Z"
+    },
+    {
+      "id": "msg_bea9ca37-119",
+      "conversationId": "conv_941f892d-0ea",
+      "role": "user",
+      "content": "Is water available in Ward 7?",
+      "createdAt": "2026-11-18T13:43:53.934Z"
+    },
+    {
+      "id": "msg_59f94a7c-99c",
+      "conversationId": "conv_941f892d-0ea",
+      "role": "assistant",
+      "content": "Hello! I am **NEERTRACE AI**, your real-time civic drinking-water intelligence assistant for Mysuru, Karnataka.\n\n**Mysuru Pilot Operational Overview:**\n- **Monitored Water Points:** 34 (across Wards 1 to 15)\n- **Currently Operational:** 32 points\n- **Degraded or Under Maintenance:** 2 points\n- **Suspected Failure Reports Pending Verification:** 12\n- **Network Reliability Index:** 75/100\n\nHow can I assist you today? You can ask about a specific water point, check ward status, or learn how to report an issue.",
+      "suggestedQuestions": [
+        "What is the status of Chamundipuram RO Plant?",
+        "Is water available in Ward 7?",
+        "How do I report a water failure?",
+        "How is the Water Reliability Score calculated?"
+      ],
+      "createdAt": "2026-11-18T13:43:53.935Z"
+    }
+  ],
+  "translationCache": [
+    {
+      "hashKey": "e1c37ee6de7fcdcdf7baee9d7546ca1f2850fc9267eba8280c985c942032e72f",
+      "sourceText": "Water is not flowing",
+      "translatedText": "ನೀರು ಬರುತ್ತಿಲ್ಲ",
+      "sourceLanguage": "en",
+      "targetLanguage": "kn",
+      "provider": "LOCAL_DICTIONARY",
+      "createdAt": "2026-11-17T15:04:47.656Z"
+    }
+  ]
+}
